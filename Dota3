@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Билды Dota 2 - Мета 7.40b</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background-color: #f4f4f4; }
+        header { text-align: center; background-color: #333; color: white; padding: 10px; }
+        nav { margin: 20px 0; text-align: center; }
+        nav a { margin: 0 15px; text-decoration: none; color: #333; }
+        section { margin: 20px 0; padding: 15px; background-color: white; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        h2 { color: #d32f2f; }
+        ul { list-style-type: disc; margin-left: 20px; }
+        img { max-width: 200px; height: auto; display: block; margin: 10px auto; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Билды Dota 2</h1>
+        <p>Актуальные сборки героев на основе меты из высокорейтинговых матчей (7000+ MMR, патч 7.40b)</p>
+    </header>
+    
+    <nav>
+        <a href="#phantom-assassin">Phantom Assassin</a>
+        <a href="#storm-spirit">Storm Spirit</a>
+        <a href="#crystal-maiden">Crystal Maiden</a>
+    </nav>
+    
+    <section id="phantom-assassin">
+        <h2>Phantom Assassin (Carry)</h2>
+        <img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phantom_assassin.png" alt="Phantom Assassin">
+        <p>Win Rate: 45.0% (4624 матча). Фасет: Sweet Release (46.2% win rate).</p>
+        <h3>Core Items:</h3>
+        <ul>
+            <li>Battle Fury (14 мин)</li>
+            <li>Desolator (21 мин)</li>
+            <li>Black King Bar (24 мин)</li>
+            <li>Skull Basher (30 мин)</li>
+            <li>Abyssal Blade (36 мин, 61.5%)</li>
+            <li>Satanic (36 мин, 43.4%)</li>
+        </ul>
+        <h3>Skill Order (первые 10 уровней):</h3>
+        <p>Stifling Dagger → Phantom Strike → Stifling Dagger → Phantom Strike → Stifling Dagger → Coup de Grace → Stifling Dagger → Phantom Strike → Phantom Strike → Talent.</p>
+        <h3>Talents:</h3>
+        <ul>
+            <li>Ур. 10: +0.6s Phantom Strike Duration (50.8%)</li>
+            <li>Ур. 15: +15% Stifling Dagger Damage (67.3%)</li>
+            <li>Ур. 20: +60 Phantom Strike Attack Speed (58.1%)</li>
+            <li>Ур. 25: +10% Coup de Grace chance</li>
+        </ul>
+    </section>
+    
+    <section id="storm-spirit">
+        <h2>Storm Spirit (Mid)</h2>
+        <img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/storm_spirit.png" alt="Storm Spirit">
+        <p>Win Rate: 50% (8096 матчей). Фасет: Static Slide (49.6% win rate).</p>
+        <h3>Core Items:</h3>
+        <ul>
+            <li>Magic Wand (5 мин)</li>
+            <li>Bottle (1 мин)</li>
+            <li>Power Treads (8 мин)</li>
+            <li>Soul Ring (7 мин)</li>
+            <li>Kaya (16 мин)</li>
+            <li>Kaya and Sange (23 мин)</li>
+            <li>Black King Bar (29 мин)</li>
+            <li>Witch Blade (22 мин, 67.0%)</li>
+        </ul>
+        <h3>Skill Order (первые 10 уровней):</h3>
+        <p>Static Remnant → Electric Vortex → Static Remnant → Electric Vortex → Ball Lightning → Overload → Static Remnant → Electric Vortex → Ball Lightning → Overload.</p>
+        <h3>Talents:</h3>
+        <ul>
+            <li>Ур. 10: -20 Overload Attack/Movement Speed Slow</li>
+            <li>Ур. 15: +1.5 Mana Regen (96.9%)</li>
+            <li>Ур. 20: +0.2s Electric Vortex Duration (69.3%)</li>
+            <li>Ур. 25: 450 Distance Auto Remnant in Ball Lightning</li>
+        </ul>
+    </section>
+    
+    <section id="crystal-maiden">
+        <h2>Crystal Maiden (Hard Support)</h2>
+        <img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/crystal_maiden.png" alt="Crystal Maiden">
+        <p>Win Rate: 52.2% (4024 матча). Фасет: Glacial Guard (52.5% win rate).</p>
+        <h3>Core Items:</h3>
+        <ul>
+            <li>Magic Wand (6 мин)</li>
+            <li>Tranquil Boots (8 мин)</li>
+            <li>Aghanim's Shard (22 мин)</li>
+            <li>Glimmer Cape (23 мин)</li>
+            <li>Blink Dagger (31 мин, 39.9%)</li>
+            <li>Force Staff (26 мин, 26.3%)</li>
+        </ul>
+        <h3>Skill Order (первые 10 уровней):</h3>
+        <p>Crystal Nova → Frostbite → Crystal Nova → Frostbite → Crystal Nova → Freezing Field → Crystal Nova → Frostbite → Freezing Field → Frostbite.</p>
+        <h3>Talents:</h3>
+        <ul>
+            <li>Ур. 10: +200 Health (81.3%)</li>
+            <li>Ур. 15: +100 Frostbite Cast Range (56.8%)</li>
+            <li>Ур. 20: +50 Freezing Field Damage (84.8%)</li>
+            <li>Ур. 25: +300 Crystal Nova Damage (54.8%)</li>
+        </ul>
+    </section>
+    
+    <footer style="text-align: center; margin-top: 20px;">
+        <p>Данные из Dota2ProTracker. Обновляй вручную по мере патчей. Создано с помощью Grok.</p>
+    </footer>
+</body>
+</html>
